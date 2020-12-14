@@ -1,1 +1,1 @@
-## [Bibliography](https://github.com/p-omahony/respiratory-sound/wiki/Bibliography)
+* [**Bibliography**](https://github.com/p-omahony/respiratory-sound/wiki/Bibliography)
